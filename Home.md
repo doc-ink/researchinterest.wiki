@@ -1,0 +1,4 @@
+Welcome to the researchinterest wiki!
+
+## what am I on about?
+The Niger-Delta region of Nigeria is a location rich in natural gas and oil. The exploration of these resources which began in 1956 has left water bodies contaminated. The direct impact on households is the threat to quality of water available for domestic consumption. Inability of utility companies to meet demand has seen households resorting to submersible pumps to service their households. However, incidence of crude oil spills has resulted in pollution of water sources available. Imagine a population of over 30 million drawing on the limited freshwater source underground? The possible consequences are yet to be addressed as it affects the population. My capstone project will provide current information on threats due to water supply.
